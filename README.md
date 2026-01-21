@@ -8,6 +8,7 @@ Curating modern data pipelines for cloud optimization
 - [MUR SST Icechunk Store Infrastructure](https://github.com/developmentseed/mursst-icechunk-updater)
 - [RASI Icechunk](https://github.com/virtual-zarr/rasi-icechunk)
 - [NLDAS Icechunk](https://github.com/virtual-zarr/nldas-icechunk)
+- [PO.DAAC recipes](https://podaac.github.io/tutorials/notebooks/Advanced_cloud/virtualizarr_recipes.html) + [operationalization](https://github.com/podaac/virtualzarr-gen)
 
 ### Transformation to Native Zarr
 
